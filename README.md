@@ -1,5 +1,19 @@
-# AI305 Task 4: Model Deployment
+# AI305 Project: Saudi Arabia Used Cars
 
+AI305 Introduction to Machine Learning, Fall 2026, University of Prince Mugrin.
+
+Machine learning on 8,248 used-car listings from syarah.com:
+
+| Task | Content |
+|---|---|
+| 1. Data Exploration | Dataset structure, statistics, data issues, train/test split |
+| 2. Price Prediction | Linear Regression, Decision Tree, Random Forest, SVR, MLP. Best: **SVR** |
+| 3. Classification | Gear_Type and Options. Best: **Random Forest** |
+| 4. Deployment | Dockerized Flask API serving the best models |
+
+Tasks 1 to 3 are in `AI305_project_parts_1_2_3 (2).ipynb`.
+
+## Task 4: Model Deployment
 A Flask app with two prediction routes, packaged in Docker.
 
 | Route | Model | Output |
